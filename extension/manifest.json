@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "From First to Second",
+  "description": "Read Japanese, look up kanji and translate phrases with an optional local engine.",
+  "version": "0.1.0",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "From First to Second"
+  },
+  "background": {
+    "service_worker": "background.mjs",
+    "type": "module"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "nativeMessaging"
+  ]
+}

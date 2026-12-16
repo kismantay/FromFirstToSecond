@@ -1,0 +1,1305 @@
+[
+  {
+    "id": "spoken-1",
+    "forms": [
+      "マジで",
+      "まじで"
+    ],
+    "readings": [
+      "まじで"
+    ],
+    "en": [
+      "seriously",
+      "for real"
+    ],
+    "ru": [
+      "серьёзно",
+      "реально"
+    ],
+    "register": "colloquial",
+    "usageRu": "усилитель или вопрос с удивлением",
+    "example": {
+      "ja": "マジで行くの？",
+      "en": "Are you really going?",
+      "ru": "Ты реально идёшь?"
+    }
+  },
+  {
+    "id": "spoken-2",
+    "forms": [
+      "マジ",
+      "まじ"
+    ],
+    "readings": [
+      "まじ"
+    ],
+    "en": [
+      "seriously",
+      "for real"
+    ],
+    "ru": [
+      "серьёзно",
+      "правда"
+    ],
+    "register": "colloquial",
+    "usageRu": "сленг, отдельная реплика часто выражает удивление",
+    "example": {
+      "ja": "マジ？ あいつも来るの？",
+      "en": "Seriously? Is he coming too?",
+      "ru": "Серьёзно? Он тоже придёт?"
+    }
+  },
+  {
+    "id": "spoken-3",
+    "forms": [
+      "やばい",
+      "ヤバい",
+      "やべえ",
+      "やべー"
+    ],
+    "readings": [
+      "やばい",
+      "やべえ"
+    ],
+    "en": [
+      "bad news",
+      "wild",
+      "awesome"
+    ],
+    "ru": [
+      "капец",
+      "жесть",
+      "нереально круто"
+    ],
+    "register": "colloquial",
+    "usageRu": "сленг: может выражать тревогу или восторг; やべえ — более грубая форма",
+    "example": {
+      "ja": "やばい、鍵がない！",
+      "en": "Oh no, the keys are gone!",
+      "ru": "Капец, ключей нет!"
+    }
+  },
+  {
+    "id": "spoken-4",
+    "forms": [
+      "ていうか",
+      "っていうか",
+      "つーか"
+    ],
+    "readings": [
+      "ていうか",
+      "っていうか",
+      "つーか"
+    ],
+    "en": [
+      "I mean",
+      "actually",
+      "anyway"
+    ],
+    "ru": [
+      "вообще-то",
+      "в смысле",
+      "погоди"
+    ],
+    "register": "colloquial",
+    "usageRu": "разговорный переход к уточнению; つーか звучит резче",
+    "example": {
+      "ja": "ていうか、なんでここにいるの？",
+      "en": "Wait, what are you even doing here?",
+      "ru": "Погоди, а ты вообще что тут делаешь?"
+    }
+  },
+  {
+    "id": "spoken-5",
+    "forms": [
+      "じゃん",
+      "じゃんか"
+    ],
+    "readings": [
+      "じゃん",
+      "じゃんか"
+    ],
+    "en": [
+      "you know",
+      "see",
+      "isn't it"
+    ],
+    "ru": [
+      "ну вот же",
+      "ведь",
+      "да ладно"
+    ],
+    "register": "colloquial",
+    "usageRu": "разговорная концовка; оттенок зависит от ситуации",
+    "example": {
+      "ja": "間に合ったじゃん！",
+      "en": "See? We made it!",
+      "ru": "Ну вот, успели же!"
+    }
+  },
+  {
+    "id": "spoken-6",
+    "forms": [
+      "ってば"
+    ],
+    "readings": [
+      "ってば"
+    ],
+    "en": [
+      "I said",
+      "come on"
+    ],
+    "ru": [
+      "да я же говорю",
+      "да … ты"
+    ],
+    "register": "colloquial",
+    "usageRu": "повтор или настойчивость; не всегда раздражение",
+    "example": {
+      "ja": "待ってってば！",
+      "en": "Come on, wait!",
+      "ru": "Да подожди ты!"
+    }
+  },
+  {
+    "id": "spoken-7",
+    "forms": [
+      "だって"
+    ],
+    "readings": [
+      "だって"
+    ],
+    "en": [
+      "but",
+      "because"
+    ],
+    "ru": [
+      "но ведь",
+      "да потому что"
+    ],
+    "register": "colloquial",
+    "usageRu": "в начале реплики часто оправдание; у формы есть другие значения",
+    "example": {
+      "ja": "だって、聞いてないもん。",
+      "en": "But nobody told me!",
+      "ru": "Так мне же никто не сказал!"
+    }
+  },
+  {
+    "id": "spoken-8",
+    "forms": [
+      "もん"
+    ],
+    "readings": [
+      "もん"
+    ],
+    "en": [
+      "because",
+      "it's just that"
+    ],
+    "ru": [
+      "ну потому что",
+      "ну же"
+    ],
+    "register": "colloquial",
+    "usageRu": "частица конца реплики, часто оправдание; не путать с существительным 物",
+    "example": {
+      "ja": "行きたくないもん。",
+      "en": "It's just that I don't want to go.",
+      "ru": "Ну не хочу я идти!"
+    }
+  },
+  {
+    "id": "spoken-9",
+    "forms": [
+      "わけない",
+      "わけがない"
+    ],
+    "readings": [
+      "わけない",
+      "わけがない"
+    ],
+    "en": [
+      "no way",
+      "can't possibly"
+    ],
+    "ru": [
+      "не может быть",
+      "да ни за что"
+    ],
+    "register": "colloquial",
+    "usageRu": "после глагола выражает невозможность или сильную уверенность",
+    "example": {
+      "ja": "あいつが忘れるわけない。",
+      "en": "There's no way he'd forget.",
+      "ru": "Да он бы ни за что не забыл."
+    }
+  },
+  {
+    "id": "spoken-10",
+    "forms": [
+      "しょうがない",
+      "仕方ない",
+      "しかたない"
+    ],
+    "readings": [
+      "しょうがない",
+      "しかたない"
+    ],
+    "en": [
+      "it can't be helped",
+      "oh well"
+    ],
+    "ru": [
+      "ничего не поделаешь",
+      "ладно уж"
+    ],
+    "register": "colloquial",
+    "usageRu": "принятие ситуации, иногда с досадой",
+    "example": {
+      "ja": "雨か。しょうがない、歩こう。",
+      "en": "Rain, huh? Oh well, let's walk.",
+      "ru": "Дождь, значит. Ну ничего, пойдём пешком."
+    }
+  },
+  {
+    "id": "spoken-11",
+    "forms": [
+      "なくちゃ",
+      "なきゃ"
+    ],
+    "readings": [
+      "なくちゃ",
+      "なきゃ"
+    ],
+    "en": [
+      "have to",
+      "must"
+    ],
+    "ru": [
+      "надо",
+      "придётся"
+    ],
+    "register": "colloquial",
+    "usageRu": "обычно стоит после основы отрицательной формы: なきゃ = なければ; なくちゃ = なくては",
+    "example": {
+      "ja": "もう行かなくちゃ。",
+      "en": "I have to go now.",
+      "ru": "Мне уже пора."
+    }
+  },
+  {
+    "id": "spoken-12",
+    "forms": [
+      "行かなくちゃ",
+      "行かなきゃ",
+      "いかなきゃ"
+    ],
+    "readings": [
+      "いかなくちゃ",
+      "いかなきゃ"
+    ],
+    "en": [
+      "have to go",
+      "gotta go"
+    ],
+    "ru": [
+      "мне пора",
+      "надо идти"
+    ],
+    "register": "colloquial",
+    "usageRu": "разговорное выражение необходимости, не буквальное отрицание",
+    "example": {
+      "ja": "ごめん、もう行かなきゃ。",
+      "en": "Sorry, I've gotta go.",
+      "ru": "Извини, мне уже пора."
+    }
+  },
+  {
+    "id": "spoken-13",
+    "forms": [
+      "ちゃった",
+      "じゃった"
+    ],
+    "readings": [
+      "ちゃった",
+      "じゃった"
+    ],
+    "en": [
+      "ended up",
+      "did it already"
+    ],
+    "ru": [
+      "взял и",
+      "уже сделал",
+      "случайно сделал"
+    ],
+    "register": "colloquial",
+    "usageRu": "сокращение てしまった / でしまった; завершённость, а не всегда сожаление",
+    "example": {
+      "ja": "宿題、家に忘れちゃった。",
+      "en": "I left my homework at home.",
+      "ru": "Блин, я домашку дома забыл."
+    }
+  },
+  {
+    "id": "spoken-14",
+    "forms": [
+      "しちゃった"
+    ],
+    "readings": [
+      "しちゃった"
+    ],
+    "en": [
+      "ended up doing it",
+      "did it"
+    ],
+    "ru": [
+      "так вышло, что я это сделал",
+      "взял и сделал"
+    ],
+    "register": "colloquial",
+    "usageRu": "разговорное してしまった; тон решает, есть ли сожаление",
+    "example": {
+      "ja": "また夜更かししちゃった。",
+      "en": "I ended up staying up late again.",
+      "ru": "Опять засиделся допоздна."
+    }
+  },
+  {
+    "id": "spoken-15",
+    "forms": [
+      "めっちゃ"
+    ],
+    "readings": [
+      "めっちゃ"
+    ],
+    "en": [
+      "really",
+      "super"
+    ],
+    "ru": [
+      "очень",
+      "прям",
+      "капец как"
+    ],
+    "register": "colloquial",
+    "usageRu": "разговорное усиление, распространено за пределами Кансая",
+    "example": {
+      "ja": "これ、めっちゃうまい！",
+      "en": "This is really good!",
+      "ru": "Это прям очень вкусно!"
+    }
+  },
+  {
+    "id": "spoken-16",
+    "forms": [
+      "オタク",
+      "ヲタク",
+      "おたく"
+    ],
+    "readings": [
+      "おたく"
+    ],
+    "en": [
+      "nerd",
+      "fan",
+      "otaku"
+    ],
+    "ru": [
+      "фанат",
+      "гик",
+      "отаку"
+    ],
+    "register": "colloquial",
+    "usageRu": "значение про увлечение; не путать с формальным お宅 в другом контексте",
+    "example": {
+      "ja": "兄貴、電車オタクなんだ。",
+      "en": "My brother is a train nerd.",
+      "ru": "Мой брат фанатеет по поездам."
+    }
+  },
+  {
+    "id": "spoken-17",
+    "forms": [
+      "ウケる",
+      "うける"
+    ],
+    "readings": [
+      "うける"
+    ],
+    "en": [
+      "that's hilarious",
+      "that's funny"
+    ],
+    "ru": [
+      "умора",
+      "вот это смешно"
+    ],
+    "register": "colloquial",
+    "usageRu": "сленг; отдельное 受ける может означать совсем другое",
+    "example": {
+      "ja": "その顔、ウケる。",
+      "en": "That face is hilarious.",
+      "ru": "Ну и рожа у тебя, умора!"
+    }
+  },
+  {
+    "id": "spoken-18",
+    "forms": [
+      "ムリ",
+      "無理",
+      "むり"
+    ],
+    "readings": [
+      "むり"
+    ],
+    "en": [
+      "no way",
+      "can't do it"
+    ],
+    "ru": [
+      "не потяну",
+      "нереально",
+      "нет уж"
+    ],
+    "register": "colloquial",
+    "usageRu": "реакция может быть про невозможность, отказ или сильную эмоцию",
+    "example": {
+      "ja": "一人じゃムリだよ。",
+      "en": "I can't do this alone.",
+      "ru": "Один я не справлюсь."
+    }
+  },
+  {
+    "id": "spoken-19",
+    "forms": [
+      "うざい",
+      "ウザい"
+    ],
+    "readings": [
+      "うざい"
+    ],
+    "en": [
+      "annoying",
+      "obnoxious"
+    ],
+    "ru": [
+      "бесит",
+      "достал",
+      "противный"
+    ],
+    "register": "colloquial",
+    "usageRu": "резкое разговорное, лучше не применять к незнакомым",
+    "example": {
+      "ja": "通知が多すぎてうざい。",
+      "en": "There are way too many notifications.",
+      "ru": "Эти уведомления уже достали."
+    }
+  },
+  {
+    "id": "spoken-20",
+    "forms": [
+      "だるい",
+      "ダルい"
+    ],
+    "readings": [
+      "だるい"
+    ],
+    "en": [
+      "sluggish",
+      "can't be bothered"
+    ],
+    "ru": [
+      "вялость",
+      "ломает",
+      "влом"
+    ],
+    "register": "colloquial",
+    "usageRu": "физическая усталость или нежелание что-то делать",
+    "example": {
+      "ja": "今日は外に出るのだるい。",
+      "en": "I can't be bothered to go out today.",
+      "ru": "Сегодня вообще влом выходить."
+    }
+  },
+  {
+    "id": "spoken-21",
+    "forms": [
+      "きもい",
+      "キモい"
+    ],
+    "readings": [
+      "きもい"
+    ],
+    "en": [
+      "creepy",
+      "gross"
+    ],
+    "ru": [
+      "мерзко",
+      "жуткий",
+      "фу"
+    ],
+    "register": "colloquial",
+    "usageRu": "резкое сокращение 気持ち悪い, о человеке оскорбительно",
+    "example": {
+      "ja": "その音、なんかキモい。",
+      "en": "That sound is kind of creepy.",
+      "ru": "От этого звука как-то жутко."
+    }
+  },
+  {
+    "id": "spoken-22",
+    "forms": [
+      "えぐい",
+      "エグい"
+    ],
+    "readings": [
+      "えぐい"
+    ],
+    "en": [
+      "brutal",
+      "intense",
+      "wild"
+    ],
+    "ru": [
+      "жёстко",
+      "дичь",
+      "сильно"
+    ],
+    "register": "colloquial",
+    "usageRu": "сленг, может быть похвалой или шоком",
+    "example": {
+      "ja": "あのラスト、えぐかった。",
+      "en": "That ending was brutal.",
+      "ru": "Ну и жёсткая концовка."
+    }
+  },
+  {
+    "id": "spoken-23",
+    "forms": [
+      "すげえ",
+      "すげー",
+      "すっげえ"
+    ],
+    "readings": [
+      "すげえ"
+    ],
+    "en": [
+      "amazing",
+      "wow"
+    ],
+    "ru": [
+      "офигеть",
+      "круто",
+      "ничего себе"
+    ],
+    "register": "colloquial",
+    "usageRu": "очень разговорный вариант すごい",
+    "example": {
+      "ja": "すげえ、これ全部描いたの？",
+      "en": "Wow, you drew all of this?",
+      "ru": "Офигеть, ты всё это нарисовал?"
+    }
+  },
+  {
+    "id": "spoken-24",
+    "forms": [
+      "ちょっと待って",
+      "ちょい待ち"
+    ],
+    "readings": [
+      "ちょっとまって",
+      "ちょいまち"
+    ],
+    "en": [
+      "wait a second",
+      "hold on"
+    ],
+    "ru": [
+      "погоди",
+      "секунду"
+    ],
+    "register": "colloquial",
+    "usageRu": "от вежливой паузы до остановки собеседника",
+    "example": {
+      "ja": "ちょっと待って、今の聞いた？",
+      "en": "Hold on, did you hear that?",
+      "ru": "Погоди, ты это слышал?"
+    }
+  },
+  {
+    "id": "spoken-25",
+    "forms": [
+      "まさか"
+    ],
+    "readings": [
+      "まさか"
+    ],
+    "en": [
+      "no way",
+      "don't tell me"
+    ],
+    "ru": [
+      "да ну",
+      "неужели",
+      "только не говори"
+    ],
+    "register": "colloquial",
+    "usageRu": "удивление или догадка, не всегда отрицание",
+    "example": {
+      "ja": "まさか、もう着いたの？",
+      "en": "No way, you're here already?",
+      "ru": "Неужели ты уже приехал?"
+    }
+  },
+  {
+    "id": "spoken-26",
+    "forms": [
+      "まいった",
+      "参った"
+    ],
+    "readings": [
+      "まいった"
+    ],
+    "en": [
+      "I'm beat",
+      "I'm in trouble"
+    ],
+    "ru": [
+      "ну всё",
+      "приплыли",
+      "сдаюсь"
+    ],
+    "register": "colloquial",
+    "usageRu": "в других контекстах 参る может быть скромным «идти/приходить»",
+    "example": {
+      "ja": "また電車が遅れた。まいったな。",
+      "en": "The train's late again. What a pain.",
+      "ru": "Опять поезд опаздывает. Ну вот."
+    }
+  },
+  {
+    "id": "spoken-27",
+    "forms": [
+      "なるほど"
+    ],
+    "readings": [
+      "なるほど"
+    ],
+    "en": [
+      "I see",
+      "that makes sense"
+    ],
+    "ru": [
+      "понятно",
+      "вот оно что"
+    ],
+    "register": "colloquial",
+    "usageRu": "сигнал понимания",
+    "example": {
+      "ja": "なるほど、それで来なかったのか。",
+      "en": "I see. That's why you didn't come.",
+      "ru": "Вот оно что. Поэтому ты и не пришёл."
+    }
+  },
+  {
+    "id": "spoken-28",
+    "forms": [
+      "そっか",
+      "そうか"
+    ],
+    "readings": [
+      "そっか",
+      "そうか"
+    ],
+    "en": [
+      "I see",
+      "oh, right"
+    ],
+    "ru": [
+      "а, ясно",
+      "понятно"
+    ],
+    "register": "colloquial",
+    "usageRu": "そっか мягче и разговорнее",
+    "example": {
+      "ja": "そっか、今日は休みなんだ。",
+      "en": "Oh, right, you're off today.",
+      "ru": "А, ясно, у тебя сегодня выходной."
+    }
+  },
+  {
+    "id": "spoken-29",
+    "forms": [
+      "やった"
+    ],
+    "readings": [
+      "やった"
+    ],
+    "en": [
+      "yes",
+      "I did it"
+    ],
+    "ru": [
+      "ура",
+      "получилось"
+    ],
+    "register": "colloquial",
+    "usageRu": "как отдельное восклицание — радость; буквально форма やる",
+    "example": {
+      "ja": "やった！ 受かった！",
+      "en": "Yes! I got in!",
+      "ru": "Ура! Меня приняли!"
+    }
+  },
+  {
+    "id": "spoken-30",
+    "forms": [
+      "あちゃー"
+    ],
+    "readings": [
+      "あちゃー"
+    ],
+    "en": [
+      "oops",
+      "oh no"
+    ],
+    "ru": [
+      "ой",
+      "вот блин"
+    ],
+    "register": "colloquial",
+    "usageRu": "неловкость или досада, часто мягко",
+    "example": {
+      "ja": "あちゃー、また忘れた。",
+      "en": "Oops, I forgot again.",
+      "ru": "Ой, опять забыл."
+    }
+  },
+  {
+    "id": "spoken-31",
+    "forms": [
+      "どんまい",
+      "ドンマイ"
+    ],
+    "readings": [
+      "どんまい"
+    ],
+    "en": [
+      "don't worry",
+      "shake it off"
+    ],
+    "ru": [
+      "не парься",
+      "ничего страшного"
+    ],
+    "register": "colloquial",
+    "usageRu": "подбадривают после ошибки, не указание прекратить волноваться буквально",
+    "example": {
+      "ja": "ミスった？ ドンマイ。",
+      "en": "Messed up? Don't sweat it.",
+      "ru": "Ошибся? Не парься."
+    }
+  },
+  {
+    "id": "spoken-32",
+    "forms": [
+      "ミスった"
+    ],
+    "readings": [
+      "みすった"
+    ],
+    "en": [
+      "I messed up",
+      "made a mistake"
+    ],
+    "ru": [
+      "накосячил",
+      "ошибся"
+    ],
+    "register": "colloquial",
+    "usageRu": "разговорное от ミスする",
+    "example": {
+      "ja": "また同じとこでミスった。",
+      "en": "I messed up at the same spot again.",
+      "ru": "Опять накосячил там же."
+    }
+  },
+  {
+    "id": "spoken-33",
+    "forms": [
+      "おつ",
+      "お疲れ",
+      "おつかれ"
+    ],
+    "readings": [
+      "おつ",
+      "おつかれ"
+    ],
+    "en": [
+      "good work",
+      "nice work",
+      "thanks for today"
+    ],
+    "ru": [
+      "спасибо за работу",
+      "молодец"
+    ],
+    "register": "colloquial",
+    "usageRu": "обычно после совместного дела; おつ особенно неформально",
+    "example": {
+      "ja": "今日もおつ。また明日。",
+      "en": "Good work today. See you tomorrow.",
+      "ru": "Спасибо за сегодня. До завтра."
+    }
+  },
+  {
+    "id": "spoken-34",
+    "forms": [
+      "ただいま"
+    ],
+    "readings": [
+      "ただいま"
+    ],
+    "en": [
+      "I'm home",
+      "I'm back"
+    ],
+    "ru": [
+      "я дома",
+      "я вернулся"
+    ],
+    "register": "colloquial",
+    "usageRu": "при возвращении домой; формальное ただ今 имеет иное значение",
+    "example": {
+      "ja": "ただいま！ おなかすいた。",
+      "en": "I'm home! I'm hungry.",
+      "ru": "Я дома! Есть хочу."
+    }
+  },
+  {
+    "id": "spoken-35",
+    "forms": [
+      "おかえり",
+      "お帰り"
+    ],
+    "readings": [
+      "おかえり"
+    ],
+    "en": [
+      "welcome home",
+      "welcome back"
+    ],
+    "ru": [
+      "с возвращением",
+      "о, ты дома"
+    ],
+    "register": "colloquial",
+    "usageRu": "ответ на ただいま",
+    "example": {
+      "ja": "おかえり。ご飯できてるよ。",
+      "en": "Welcome home. Dinner's ready.",
+      "ru": "О, ты дома. Ужин готов."
+    }
+  },
+  {
+    "id": "spoken-36",
+    "forms": [
+      "ほんま",
+      "ホンマ"
+    ],
+    "readings": [
+      "ほんま"
+    ],
+    "en": [
+      "really",
+      "true"
+    ],
+    "ru": [
+      "правда",
+      "реально"
+    ],
+    "register": "colloquial",
+    "usageRu": "кансайская форма, может быть и вопросом",
+    "example": {
+      "ja": "ほんまに来るん？",
+      "en": "Are you really coming?",
+      "ru": "Ты правда придёшь?"
+    }
+  },
+  {
+    "id": "spoken-37",
+    "forms": [
+      "なんでやねん"
+    ],
+    "readings": [
+      "なんでやねん"
+    ],
+    "en": [
+      "come on",
+      "what are you talking about"
+    ],
+    "ru": [
+      "да с чего вдруг",
+      "ты чего"
+    ],
+    "register": "colloquial",
+    "usageRu": "Кансай, часто шутливое возражение или реакция на нелепость",
+    "example": {
+      "ja": "今日の宿題は百ページ。なんでやねん！",
+      "en": "Today's homework is a hundred pages. Come on!",
+      "ru": "Сегодня домашка на сто страниц. Да вы чего!"
+    }
+  },
+  {
+    "id": "spoken-38",
+    "forms": [
+      "せやねん"
+    ],
+    "readings": [
+      "せやねん"
+    ],
+    "en": [
+      "exactly",
+      "that's right"
+    ],
+    "ru": [
+      "вот именно",
+      "так и есть"
+    ],
+    "register": "colloquial",
+    "usageRu": "Кансай, подтверждение с оттенком «в этом-то дело»",
+    "example": {
+      "ja": "せやねん、そこが問題や。",
+      "en": "Exactly, that's the problem.",
+      "ru": "Вот именно, в этом-то и проблема."
+    }
+  },
+  {
+    "id": "spoken-39",
+    "forms": [
+      "あかん"
+    ],
+    "readings": [
+      "あかん"
+    ],
+    "en": [
+      "no good",
+      "can't",
+      "not allowed"
+    ],
+    "ru": [
+      "нельзя",
+      "не пойдёт",
+      "всё, не могу"
+    ],
+    "register": "colloquial",
+    "usageRu": "Кансай, значение меняется по ситуации",
+    "example": {
+      "ja": "あかん、もう眠いわ。",
+      "en": "I can't, I'm already falling asleep.",
+      "ru": "Всё, уже глаза слипаются."
+    }
+  },
+  {
+    "id": "spoken-40",
+    "forms": [
+      "知らんけど"
+    ],
+    "readings": [
+      "しらんけど"
+    ],
+    "en": [
+      "though I could be wrong",
+      "don't quote me"
+    ],
+    "ru": [
+      "но я не уверен",
+      "за точность не ручаюсь"
+    ],
+    "register": "colloquial",
+    "usageRu": "разговорная оговорка, особенно ассоциируется с Кансаем",
+    "example": {
+      "ja": "たぶん休みやで。知らんけど。",
+      "en": "It's probably closed, but don't quote me.",
+      "ru": "Наверное, закрыто. Но я не уверен."
+    }
+  },
+  {
+    "id": "spoken-41",
+    "forms": [
+      "ドキドキ",
+      "どきどき"
+    ],
+    "readings": [
+      "どきどき"
+    ],
+    "en": [
+      "heart pounding",
+      "nervous excitement"
+    ],
+    "ru": [
+      "сердце колотится",
+      "волнение"
+    ],
+    "register": "colloquial",
+    "usageRu": "от страха, ожидания или влюблённости",
+    "example": {
+      "ja": "発表の前はドキドキする。",
+      "en": "My heart races before a presentation.",
+      "ru": "Перед выступлением сердце колотится."
+    }
+  },
+  {
+    "id": "spoken-42",
+    "forms": [
+      "ワクワク",
+      "わくわく"
+    ],
+    "readings": [
+      "わくわく"
+    ],
+    "en": [
+      "excited anticipation",
+      "excited"
+    ],
+    "ru": [
+      "в предвкушении",
+      "не терпится"
+    ],
+    "register": "colloquial",
+    "usageRu": "обычно приятное ожидание",
+    "example": {
+      "ja": "明日の遠足、ワクワクする。",
+      "en": "I'm excited about tomorrow's trip.",
+      "ru": "Не терпится поехать завтра на экскурсию."
+    }
+  },
+  {
+    "id": "spoken-43",
+    "forms": [
+      "イライラ",
+      "いらいら"
+    ],
+    "readings": [
+      "いらいら"
+    ],
+    "en": [
+      "irritated",
+      "frustrated"
+    ],
+    "ru": [
+      "раздражаться",
+      "нервничать"
+    ],
+    "register": "colloquial",
+    "usageRu": "звук не имитирует, описывает состояние",
+    "example": {
+      "ja": "待たされてイライラする。",
+      "en": "Being made to wait is getting on my nerves.",
+      "ru": "Меня бесит, что приходится ждать."
+    }
+  },
+  {
+    "id": "spoken-44",
+    "forms": [
+      "シーン",
+      "しーん"
+    ],
+    "readings": [
+      "しーん"
+    ],
+    "en": [
+      "total silence",
+      "dead quiet"
+    ],
+    "ru": [
+      "гробовая тишина",
+      "тихо"
+    ],
+    "register": "colloquial",
+    "usageRu": "звукопись тишины; английское заимствование scene — другой смысл",
+    "example": {
+      "ja": "教室がシーンとした。",
+      "en": "The classroom went dead quiet.",
+      "ru": "В классе повисла гробовая тишина."
+    }
+  },
+  {
+    "id": "spoken-45",
+    "forms": [
+      "じー",
+      "ジー",
+      "じーっ"
+    ],
+    "readings": [
+      "じー"
+    ],
+    "en": [
+      "staring",
+      "intently"
+    ],
+    "ru": [
+      "пристально смотрит",
+      "уставился"
+    ],
+    "register": "colloquial",
+    "usageRu": "эффект в манге; в иных контекстах может обозначать гул",
+    "example": {
+      "ja": "何でそんなにじーっと見るの？",
+      "en": "Why are you staring at me?",
+      "ru": "Чего так уставился?"
+    }
+  },
+  {
+    "id": "spoken-46",
+    "forms": [
+      "バタン",
+      "ばたん"
+    ],
+    "readings": [
+      "ばたん"
+    ],
+    "en": [
+      "slam",
+      "thud"
+    ],
+    "ru": [
+      "хлоп",
+      "бах"
+    ],
+    "register": "colloquial",
+    "usageRu": "звук захлопнувшейся двери или падения",
+    "example": {
+      "ja": "ドアがバタンと閉まった。",
+      "en": "The door slammed shut.",
+      "ru": "Дверь с хлопком закрылась."
+    }
+  },
+  {
+    "id": "spoken-47",
+    "forms": [
+      "ガーン",
+      "がーん"
+    ],
+    "readings": [
+      "がーん"
+    ],
+    "en": [
+      "shock",
+      "devastation"
+    ],
+    "ru": [
+      "вот облом",
+      "я в шоке"
+    ],
+    "register": "colloquial",
+    "usageRu": "визуальный эффект разочарования, а не всегда буквальный звук",
+    "example": {
+      "ja": "ガーン、売り切れだ。",
+      "en": "Oh no, it's sold out.",
+      "ru": "Вот облом, всё распродано."
+    }
+  },
+  {
+    "id": "spoken-48",
+    "forms": [
+      "ともかく"
+    ],
+    "readings": [
+      "ともかく"
+    ],
+    "en": [
+      "anyway",
+      "for now"
+    ],
+    "ru": [
+      "как бы то ни было",
+      "в любом случае"
+    ],
+    "register": "colloquial",
+    "usageRu": "закрывает отступление или возвращает к делу",
+    "example": {
+      "ja": "ともかく、先に帰ろう。",
+      "en": "Anyway, let's head back first.",
+      "ru": "В любом случае давай сначала вернёмся."
+    }
+  },
+  {
+    "id": "spoken-49",
+    "forms": [
+      "ぶっちゃけ"
+    ],
+    "readings": [
+      "ぶっちゃけ"
+    ],
+    "en": [
+      "honestly",
+      "to be blunt"
+    ],
+    "ru": [
+      "честно говоря",
+      "если начистоту"
+    ],
+    "register": "colloquial",
+    "usageRu": "неформальное предисловие к откровенной реплике",
+    "example": {
+      "ja": "ぶっちゃけ、ちょっと怖い。",
+      "en": "Honestly, I'm a little scared.",
+      "ru": "Если начистоту, мне немного страшно."
+    }
+  },
+  {
+    "id": "spoken-50",
+    "forms": [
+      "ありえない",
+      "有り得ない"
+    ],
+    "readings": [
+      "ありえない"
+    ],
+    "en": [
+      "unbelievable",
+      "impossible"
+    ],
+    "ru": [
+      "не может быть",
+      "это немыслимо"
+    ],
+    "register": "colloquial",
+    "usageRu": "шок, осуждение либо реальная невозможность",
+    "example": {
+      "ja": "そんな言い方、ありえない。",
+      "en": "I can't believe you'd say it like that.",
+      "ru": "Как вообще можно так говорить?"
+    }
+  },
+  {
+    "id": "spoken-51",
+    "forms": [
+      "わりぃ",
+      "悪い"
+    ],
+    "readings": [
+      "わりぃ",
+      "わるい"
+    ],
+    "en": [
+      "my bad",
+      "sorry"
+    ],
+    "ru": [
+      "мой косяк",
+      "извини"
+    ],
+    "register": "colloquial",
+    "usageRu": "わりぃ — резкое или нарочито фамильярное извинение; 悪い также значит «плохой»",
+    "example": {
+      "ja": "待たせてわりぃ。",
+      "en": "Sorry I kept you waiting.",
+      "ru": "Извини, что заставил ждать."
+    }
+  }
+]

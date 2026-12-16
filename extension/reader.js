@@ -24,14 +24,20 @@
   const close=document.createElement('button');close.type='button';close.textContent='Close';close.style.cssText='float:right;margin:0 0 6px 6px;cursor:pointer';close.onclick=()=>{request++;clear();};box.append(close);shadow.append(box);document.documentElement.append(panel);
   const detail=document.createElement('div');detail.textContent='Looking up locally…';box.append(detail);
   try{
-   const [reply,pref]=await Promise.all([chrome.runtime.sendMessage({type:'dictionary-lookup',query:slice,source:'ja'}),chrome.storage.local.get(['target'])]);
+   const pref=await chrome.storage.local.get(['glossLanguage','target']);
+   const language=(pref.glossLanguage??pref.target)==='ru'?'ru':'en';
+   const reply=await chrome.runtime.sendMessage({type:'dictionary-lookup',query:slice,source:'ja',target:language});
    if(id!==request)return;
    if(reply?.error)throw Error(reply.error);
    detail.replaceChildren();
-   const language=pref.target==='ru'?'ru':'en';
    const line=(value,bold)=>{const p=document.createElement(bold?'strong':'div');p.textContent=value;detail.append(p);};
    const e=reply?.entries?.[0],k=reply?.characters?.[0];
-   if(e){line(e.forms.join(' / '),true);line(e.readings.join(' / '));line((e[language]?.length?e[language]:e.en??[]).join('; ')||'No local gloss.');if(e.example)line(e.example.ja);}
+   if(e){line(e.forms[0],true);if(e.readings?.length)line(e.readings.join(' / '));
+    const gloss=(e[language]?.length?e[language]:e.en??[]).join('; ');
+    if(gloss)line((language==='ru'&&!e.ru?.length?'Только английский: ':'')+gloss);else line(language==='ru'?'Нет локального значения.':'No local gloss.');
+    if(language==='ru'&&e.usageRu)line(e.usageRu);
+    if(e.example){line(e.example.ja);if(e.example[language])line(e.example[language]);}}
+
    if(k&&(!e||e.forms.some(form=>form.startsWith(k.char)))){line(k.char+' · '+[...(k.on??[]),...(k.kun??[])].join(' / '));}
    if(!e&&!k)line('No local match for: '+slice.slice(0,8));
   }catch{if(id===request)detail.textContent='Could not load the local dictionary.';}

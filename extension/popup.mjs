@@ -14,7 +14,7 @@ function say(text) {
 }
 function sync(which){
  [s.value,t.value]=which==='target'?[...orderLanguages(t.value,s.value)].reverse():orderLanguages(s.value,t.value);
- chrome.storage?.local.set({source:s.value,target:t.value}).catch(()=>{});
+ chrome.storage?.local.set({source:s.value,target:t.value,...(s.value==='ja'?{glossLanguage:t.value}:{})}).catch(()=>{});
 }
 s.onchange=()=>sync('source');t.onchange=()=>sync('target');q.oninput=()=>{typing=true;generation++;};
 $('swap').onclick=()=>{[s.value,t.value]=[t.value,s.value];sync('source');};
@@ -25,7 +25,7 @@ $('lookup').onclick=async()=>{
  const source=s.value,target=t.value;
  results.replaceChildren();message('Searching locally…');
  try{
-  const {entries,characters,expanded}=await find(text,source);
+  const {entries,characters,expanded}=await find(text,source,target);
   if(stamp!==generation)return;
   for(const e of entries){
    const a=card(e.forms.join(' / '));const read=e.readings?.join(' / ');
@@ -34,8 +34,11 @@ $('lookup').onclick=async()=>{
     const gloss=e[target]?.length?e[target]:e.en;
     write('p',gloss?.length?(e[target]?.length?'':'English fallback: ')+gloss.join('; '):'No gloss in this language.',a);
    }
+   if(e.register)write('small',target==='ru'?'Разговорное':'Colloquial',a);
+   if(e.usageRu && (target==='ru'||source==='ru'))write('small',e.usageRu,a);
    if(e.example){write('p',e.example.ja,a);write('small',e.example[target==='ja'?source:target]??'',a);}
    if(e.source)write('small',e.source,a);
+   if(e.sourceUrl?.startsWith('https://ru.wiktionary.org/wiki/')){const aLink=write('a','Wiktionary entry',a);aLink.href=e.sourceUrl;aLink.target='_blank';aLink.rel='noopener noreferrer';}
    const b=write('button','Listen',a);b.type='button';b.onclick=()=>say(e.readings?.[0]||e.forms[0]);
   }
   for(const k of characters){

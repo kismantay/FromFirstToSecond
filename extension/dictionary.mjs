@@ -1,8 +1,8 @@
 const marks=/[\p{P}\p{Z}\s]+/gu;
-export const normalize=(value)=>String(value??'').normalize('NFKC').toLocaleLowerCase().trim().replace(marks,' ');
+export const normalize=(value)=>String(value??'').normalize('NFKC').toLocaleLowerCase().trim().replace(marks,' ').replaceAll('ё','е').trim();
 const ja=/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u;
 const han=/\p{Script=Han}/gu;
-export function lookup(entries, query, source, limit=12){
+export function lookup(entries, query, source, limit=12, target='en'){
  const q=normalize(query); if(!q||q.length>180)return [];
  const results=[];
  for(const entry of entries){
@@ -10,12 +10,14 @@ export function lookup(entries, query, source, limit=12){
   const score=values.reduce((best,value)=>{
    const key=normalize(value);
    if(key===q||key==='to '+q)return Math.max(best,3);
-   if(source==='ja'&&key.length>1&&q.startsWith(key))return Math.max(best,2+Math.min(key.length,32)/100);
+   if(source==='ja'&&key&&q.startsWith(key)&&(key.length>1||/^\p{Script=Han}$/u.test(key)))return Math.max(best,2+Math.min(key.length,32)/100);
    return best;
   },0);
   if(score)results.push({score,entry});
  }
- return results.sort((a,b)=>b.score-a.score).slice(0,limit).map(x=>x.entry);
+ return results.sort((a,b)=>b.score-a.score
+  || (source==='ja' ? Number(Boolean(b.entry[target]?.length))-Number(Boolean(a.entry[target]?.length)) : 0)
+  || Number(Boolean(b.entry.register))-Number(Boolean(a.entry.register))).slice(0,limit).map(x=>x.entry);
 }
 export function kanjiIn(query, dictionary){
  return [...new Set(String(query).match(han)??[])].slice(0,8).filter(char=>dictionary[char]).map(char=>({char,...dictionary[char]}));

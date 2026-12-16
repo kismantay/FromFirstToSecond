@@ -1,0 +1,729 @@
+[
+  {
+    "id": "starter-1",
+    "forms": [
+      "日本"
+    ],
+    "readings": [
+      "にほん"
+    ],
+    "en": [
+      "Japan"
+    ],
+    "ru": [
+      "Япония"
+    ],
+    "example": {
+      "ja": "日本に行きたい。",
+      "en": "I want to go to Japan.",
+      "ru": "Я хочу поехать в Японию."
+    }
+  },
+  {
+    "id": "starter-2",
+    "forms": [
+      "日本語"
+    ],
+    "readings": [
+      "にほんご"
+    ],
+    "en": [
+      "Japanese language",
+      "Japanese"
+    ],
+    "ru": [
+      "японский язык",
+      "японский"
+    ],
+    "example": {
+      "ja": "日本語を勉強しています。",
+      "en": "I’m studying Japanese.",
+      "ru": "Я изучаю японский язык."
+    }
+  },
+  {
+    "id": "starter-3",
+    "forms": [
+      "今日"
+    ],
+    "readings": [
+      "きょう"
+    ],
+    "en": [
+      "today"
+    ],
+    "ru": [
+      "сегодня"
+    ],
+    "example": {
+      "ja": "今日は休みです。",
+      "en": "Today is a day off.",
+      "ru": "Сегодня выходной."
+    }
+  },
+  {
+    "id": "starter-4",
+    "forms": [
+      "明日"
+    ],
+    "readings": [
+      "あした"
+    ],
+    "en": [
+      "tomorrow"
+    ],
+    "ru": [
+      "завтра"
+    ],
+    "example": {
+      "ja": "明日また会おう。",
+      "en": "Let’s meet again tomorrow.",
+      "ru": "Давай встретимся снова завтра."
+    }
+  },
+  {
+    "id": "starter-5",
+    "forms": [
+      "昨日"
+    ],
+    "readings": [
+      "きのう"
+    ],
+    "en": [
+      "yesterday"
+    ],
+    "ru": [
+      "вчера"
+    ],
+    "example": {
+      "ja": "昨日は雨だった。",
+      "en": "It rained yesterday.",
+      "ru": "Вчера был дождь."
+    }
+  },
+  {
+    "id": "starter-6",
+    "forms": [
+      "本"
+    ],
+    "readings": [
+      "ほん"
+    ],
+    "en": [
+      "book"
+    ],
+    "ru": [
+      "книга"
+    ],
+    "example": {
+      "ja": "本を読む。",
+      "en": "I read a book.",
+      "ru": "Я читаю книгу."
+    }
+  },
+  {
+    "id": "starter-7",
+    "forms": [
+      "読む"
+    ],
+    "readings": [
+      "よむ"
+    ],
+    "en": [
+      "to read",
+      "read"
+    ],
+    "ru": [
+      "читать"
+    ],
+    "example": {
+      "ja": "漫画を読む。",
+      "en": "I read manga.",
+      "ru": "Я читаю мангу."
+    }
+  },
+  {
+    "id": "starter-8",
+    "forms": [
+      "見る"
+    ],
+    "readings": [
+      "みる"
+    ],
+    "en": [
+      "to see",
+      "to watch",
+      "see",
+      "watch"
+    ],
+    "ru": [
+      "смотреть",
+      "видеть"
+    ],
+    "example": {
+      "ja": "映画を見る。",
+      "en": "I watch a film.",
+      "ru": "Я смотрю фильм."
+    }
+  },
+  {
+    "id": "starter-9",
+    "forms": [
+      "食べる"
+    ],
+    "readings": [
+      "たべる"
+    ],
+    "en": [
+      "to eat",
+      "eat"
+    ],
+    "ru": [
+      "есть",
+      "кушать"
+    ],
+    "example": {
+      "ja": "ご飯を食べる。",
+      "en": "I eat a meal.",
+      "ru": "Я ем."
+    }
+  },
+  {
+    "id": "starter-10",
+    "forms": [
+      "食べました"
+    ],
+    "readings": [
+      "たべました"
+    ],
+    "en": [
+      "ate",
+      "have eaten"
+    ],
+    "ru": [
+      "поел",
+      "поела",
+      "съел",
+      "съела"
+    ]
+  },
+  {
+    "id": "starter-11",
+    "forms": [
+      "行く"
+    ],
+    "readings": [
+      "いく"
+    ],
+    "en": [
+      "to go",
+      "go"
+    ],
+    "ru": [
+      "идти",
+      "ехать"
+    ],
+    "example": {
+      "ja": "駅に行く。",
+      "en": "I go to the station.",
+      "ru": "Я иду на станцию."
+    }
+  },
+  {
+    "id": "starter-12",
+    "forms": [
+      "待つ"
+    ],
+    "readings": [
+      "まつ"
+    ],
+    "en": [
+      "to wait",
+      "wait"
+    ],
+    "ru": [
+      "ждать"
+    ],
+    "example": {
+      "ja": "ここで待つ。",
+      "en": "I wait here.",
+      "ru": "Я жду здесь."
+    }
+  },
+  {
+    "id": "starter-13",
+    "forms": [
+      "聞く"
+    ],
+    "readings": [
+      "きく"
+    ],
+    "en": [
+      "to listen",
+      "to ask",
+      "listen",
+      "ask"
+    ],
+    "ru": [
+      "слушать",
+      "спрашивать"
+    ]
+  },
+  {
+    "id": "starter-14",
+    "forms": [
+      "話す"
+    ],
+    "readings": [
+      "はなす"
+    ],
+    "en": [
+      "to speak",
+      "to talk",
+      "speak",
+      "talk"
+    ],
+    "ru": [
+      "говорить",
+      "разговаривать"
+    ]
+  },
+  {
+    "id": "starter-15",
+    "forms": [
+      "分かる"
+    ],
+    "readings": [
+      "わかる"
+    ],
+    "en": [
+      "to understand",
+      "understand"
+    ],
+    "ru": [
+      "понимать"
+    ]
+  },
+  {
+    "id": "starter-16",
+    "forms": [
+      "分からない"
+    ],
+    "readings": [
+      "わからない"
+    ],
+    "en": [
+      "I don’t understand",
+      "not understand"
+    ],
+    "ru": [
+      "не понимаю",
+      "не понимать"
+    ]
+  },
+  {
+    "id": "starter-17",
+    "forms": [
+      "ありがとう"
+    ],
+    "readings": [
+      "ありがとう"
+    ],
+    "en": [
+      "thank you",
+      "thanks"
+    ],
+    "ru": [
+      "спасибо"
+    ],
+    "example": {
+      "ja": "手伝ってくれてありがとう。",
+      "en": "Thanks for helping me.",
+      "ru": "Спасибо, что помог."
+    }
+  },
+  {
+    "id": "starter-18",
+    "forms": [
+      "こんにちは"
+    ],
+    "readings": [
+      "こんにちは"
+    ],
+    "en": [
+      "hello",
+      "good afternoon"
+    ],
+    "ru": [
+      "здравствуйте",
+      "привет"
+    ]
+  },
+  {
+    "id": "starter-19",
+    "forms": [
+      "ごめん"
+    ],
+    "readings": [
+      "ごめん"
+    ],
+    "en": [
+      "sorry",
+      "my apologies"
+    ],
+    "ru": [
+      "извини",
+      "прости"
+    ]
+  },
+  {
+    "id": "starter-20",
+    "forms": [
+      "大丈夫"
+    ],
+    "readings": [
+      "だいじょうぶ"
+    ],
+    "en": [
+      "okay",
+      "all right"
+    ],
+    "ru": [
+      "всё в порядке",
+      "нормально"
+    ],
+    "example": {
+      "ja": "大丈夫ですか。",
+      "en": "Are you all right?",
+      "ru": "Ты в порядке?"
+    }
+  },
+  {
+    "id": "starter-21",
+    "forms": [
+      "本当"
+    ],
+    "readings": [
+      "ほんとう"
+    ],
+    "en": [
+      "truth",
+      "reality",
+      "really"
+    ],
+    "ru": [
+      "правда",
+      "действительно"
+    ]
+  },
+  {
+    "id": "starter-22",
+    "forms": [
+      "漫画"
+    ],
+    "readings": [
+      "まんが"
+    ],
+    "en": [
+      "manga",
+      "comics"
+    ],
+    "ru": [
+      "манга",
+      "комикс"
+    ],
+    "example": {
+      "ja": "漫画が好きです。",
+      "en": "I like manga.",
+      "ru": "Мне нравится манга."
+    }
+  },
+  {
+    "id": "starter-23",
+    "forms": [
+      "学校"
+    ],
+    "readings": [
+      "がっこう"
+    ],
+    "en": [
+      "school"
+    ],
+    "ru": [
+      "школа"
+    ]
+  },
+  {
+    "id": "starter-24",
+    "forms": [
+      "友達"
+    ],
+    "readings": [
+      "ともだち"
+    ],
+    "en": [
+      "friend"
+    ],
+    "ru": [
+      "друг",
+      "подруга"
+    ]
+  },
+  {
+    "id": "starter-25",
+    "forms": [
+      "時間"
+    ],
+    "readings": [
+      "じかん"
+    ],
+    "en": [
+      "time",
+      "hour"
+    ],
+    "ru": [
+      "время",
+      "час"
+    ]
+  },
+  {
+    "id": "starter-26",
+    "forms": [
+      "電車"
+    ],
+    "readings": [
+      "でんしゃ"
+    ],
+    "en": [
+      "train"
+    ],
+    "ru": [
+      "поезд",
+      "электричка"
+    ]
+  },
+  {
+    "id": "starter-27",
+    "forms": [
+      "駅"
+    ],
+    "readings": [
+      "えき"
+    ],
+    "en": [
+      "station"
+    ],
+    "ru": [
+      "станция",
+      "вокзал"
+    ]
+  },
+  {
+    "id": "starter-28",
+    "forms": [
+      "水"
+    ],
+    "readings": [
+      "みず"
+    ],
+    "en": [
+      "water"
+    ],
+    "ru": [
+      "вода"
+    ],
+    "example": {
+      "ja": "水をください。",
+      "en": "Water, please.",
+      "ru": "Дайте воды, пожалуйста."
+    }
+  },
+  {
+    "id": "starter-29",
+    "forms": [
+      "猫"
+    ],
+    "readings": [
+      "ねこ"
+    ],
+    "en": [
+      "cat"
+    ],
+    "ru": [
+      "кошка",
+      "кот"
+    ]
+  },
+  {
+    "id": "starter-30",
+    "forms": [
+      "犬"
+    ],
+    "readings": [
+      "いぬ"
+    ],
+    "en": [
+      "dog"
+    ],
+    "ru": [
+      "собака",
+      "пёс"
+    ]
+  },
+  {
+    "id": "starter-31",
+    "forms": [
+      "好き"
+    ],
+    "readings": [
+      "すき"
+    ],
+    "en": [
+      "liking",
+      "to like",
+      "like"
+    ],
+    "ru": [
+      "нравиться",
+      "любить"
+    ]
+  },
+  {
+    "id": "starter-32",
+    "forms": [
+      "何"
+    ],
+    "readings": [
+      "なに"
+    ],
+    "en": [
+      "what"
+    ],
+    "ru": [
+      "что"
+    ]
+  },
+  {
+    "id": "starter-33",
+    "forms": [
+      "誰"
+    ],
+    "readings": [
+      "だれ"
+    ],
+    "en": [
+      "who"
+    ],
+    "ru": [
+      "кто"
+    ]
+  },
+  {
+    "id": "starter-34",
+    "forms": [
+      "山"
+    ],
+    "readings": [
+      "やま"
+    ],
+    "en": [
+      "mountain"
+    ],
+    "ru": [
+      "гора"
+    ]
+  },
+  {
+    "id": "starter-35",
+    "forms": [
+      "川"
+    ],
+    "readings": [
+      "かわ"
+    ],
+    "en": [
+      "river"
+    ],
+    "ru": [
+      "река"
+    ]
+  },
+  {
+    "id": "starter-36",
+    "forms": [
+      "空"
+    ],
+    "readings": [
+      "そら"
+    ],
+    "en": [
+      "sky"
+    ],
+    "ru": [
+      "небо"
+    ]
+  },
+  {
+    "id": "starter-37",
+    "forms": [
+      "雨"
+    ],
+    "readings": [
+      "あめ"
+    ],
+    "en": [
+      "rain"
+    ],
+    "ru": [
+      "дождь"
+    ]
+  },
+  {
+    "id": "starter-38",
+    "forms": [
+      "光"
+    ],
+    "readings": [
+      "ひかり"
+    ],
+    "en": [
+      "light"
+    ],
+    "ru": [
+      "свет"
+    ]
+  },
+  {
+    "id": "starter-39",
+    "forms": [
+      "勉強"
+    ],
+    "readings": [
+      "べんきょう"
+    ],
+    "en": [
+      "study",
+      "studying"
+    ],
+    "ru": [
+      "учёба",
+      "изучение"
+    ]
+  },
+  {
+    "id": "starter-40",
+    "forms": [
+      "先生"
+    ],
+    "readings": [
+      "せんせい"
+    ],
+    "en": [
+      "teacher"
+    ],
+    "ru": [
+      "учитель",
+      "преподаватель"
+    ]
+  }
+]

@@ -1,9 +1,11 @@
 """Convert selected open dictionary dumps into local extension assets."""
 import argparse
+from datetime import date
 import gzip
 import json
 from pathlib import Path
 import xml.etree.ElementTree as ET
+from urllib.parse import quote
 
 LANG = "{http://www.w3.org/XML/1998/namespace}lang"
 
@@ -37,10 +39,12 @@ def english(path):
                    "en": list(dict.fromkeys(gloss)), "ru": [], "source": "JMdict (EDRDG), CC BY-SA 4.0"}
 
 
-def russian(path):
+def russian(path, readings):
     open_file = gzip.open if path.name.endswith(".gz") else open
     with open_file(path, "rt", encoding="utf-8") as stream:
         for row in stream:
+            if not row.strip():
+                continue
             item = json.loads(row)
             word = item.get("word")
             if item.get("lang_code") != "ja" or not word:
@@ -48,9 +52,10 @@ def russian(path):
             gloss = [g for sense in item.get("senses", []) for g in sense.get("glosses", [])
                      if isinstance(g, str) and g.strip()]
             if gloss:
-                yield {"id": "ruwiktionary-" + word, "forms": [word], "readings": [],
+                yield {"id": "ruwiktionary-" + word, "forms": [word], "readings": readings.get(word, []),
                        "en": [], "ru": list(dict.fromkeys(gloss)),
-                       "source": "Russian Wiktionary entry: " + word + " (via Kaikki), CC BY-SA 4.0"}
+                       "source": "Russian Wiktionary (via Kaikki), CC BY-SA 4.0",
+                       "sourceUrl": "https://ru.wiktionary.org/wiki/" + quote(word, safe="")}
 
 
 def kanji(path):
@@ -80,11 +85,29 @@ def main():
     args.out.mkdir(parents=True, exist_ok=True)
     words = list(english(args.jmdict)) if args.jmdict else []
     if args.russian_wiki:
-        words.extend(russian(args.russian_wiki))
+        readings = {}
+        for entry in words:
+            for form in entry['forms']:
+                readings[form] = list(dict.fromkeys(readings.get(form, []) + entry['readings']))
+        words.extend(russian(args.russian_wiki, readings))
     if args.jmdict or args.russian_wiki:
         (args.out / "imported-words.json").write_text(json.dumps(words, ensure_ascii=False), encoding="utf-8")
     if args.kanjidic:
         (args.out / "imported-kanji.json").write_text(json.dumps(dict(kanji(args.kanjidic)), ensure_ascii=False), encoding="utf-8")
+    attribution_path = args.out / "imported-attribution.json"
+    previous = json.loads(attribution_path.read_text(encoding="utf-8")) if attribution_path.exists() else {}
+    attribution = {
+        "JMdict": (args.jmdict, "https://www.edrdg.org/edrdg/licence.html"),
+        "KANJIDIC2": (args.kanjidic, "https://www.edrdg.org/edrdg/licence.html"),
+        "Russian Wiktionary via Kaikki": (args.russian_wiki, "https://kaikki.org/ruwiktionary/"),
+    }
+    if args.jmdict or args.russian_wiki:
+        for k in ["JMdict", "Russian Wiktionary via Kaikki"]:
+            previous.pop(k, None)
+    previous.update({name: {"input": p.name, "attribution": url, "converted": str(date.today()),
+                            "license": "https://creativecommons.org/licenses/by-sa/4.0/"}
+                    for name, (p, url) in attribution.items() if p})
+    attribution_path.write_text(json.dumps(previous, ensure_ascii=False, indent=2), encoding="utf-8")
     print("Imported", len(words), "word entries.")
 
 

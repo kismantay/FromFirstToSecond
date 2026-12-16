@@ -2,15 +2,19 @@
 
 An open-source Japanese reading companion for Chrome. Look up Japanese words, readings and kanji; search English or Russian words in the other direction. Phrase translation can run entirely on your computer through an optional local Argos Translate helper.
 
-## Load the extension
+## Install from GitHub
 
-1. Download or clone this repository.
-2. Open `chrome://extensions`, enable **Developer mode**, select **Load unpacked**, and choose the `extension` folder.
-3. Select text on a regular web page and open the extension, or paste text into its search box. To look up Japanese directly on a page, click **Enable Alt-click on this page**, then Alt-click (Option-click on Mac) Japanese text. Activation is per page and ends when you reload or navigate.
+```sh
+git clone https://github.com/kismantay/FromFirstToSecond.git
+cd FromFirstToSecond
+```
+
+1. Open `chrome://extensions`, enable **Developer mode**, select **Load unpacked**, and choose the `extension` folder.
+2. Select text on a regular web page and open the extension, or paste text into its search box. To look up Japanese directly on a page, click **Enable Alt-click on this page**, then Alt-click (Option-click on Mac) Japanese text. Activation is per page and ends when you reload or navigate.
 
 The included starter set works without internet or accounts. It includes original English and Russian glosses and examples, including a separately marked colloquial set with contractions, Kansai speech and sound effects. It is not a comprehensive dictionary. Pronunciation playback uses an installed local Japanese system voice. Selectable manga text works like other text; pictures and scanned pages require OCR, which is not included. The extension currently supports Japanese, English and Russian. Kazakh and microphone dictation are not implemented.
 
-## Add larger offline dictionaries
+## Add the full offline dictionaries
 
 Download the dictionary files once, then import them locally. The extension does not download data itself. You can transfer the files from another device for an offline setup.
 
@@ -18,11 +22,12 @@ Download the dictionary files once, then import them locally. The extension does
 - [Japanese entries from Russian Wiktionary via Kaikki](https://kaikki.org/ruwiktionary/): you can also use its raw JSONL dump. Only Japanese entries are imported.
 
 ```sh
-python3 tools/import_dictionaries.py --jmdict ~/Downloads/JMdict_e.gz \
-  --kanjidic ~/Downloads/kanjidic2.xml.gz
-# Optional, include your local copy of the Russian Wiktionary dump:
-python3 tools/import_dictionaries.py --jmdict ~/Downloads/JMdict_e.gz \
-  --kanjidic ~/Downloads/kanjidic2.xml.gz --russian-wiki ~/Downloads/russian-ja.jsonl
+mkdir -p sources
+curl -fL --retry 2 https://www.edrdg.org/pub/Nihongo/JMdict_e.gz -o sources/JMdict_e.gz
+curl -fL --retry 2 https://www.edrdg.org/pub/Nihongo/kanjidic2.xml.gz -o sources/kanjidic2.xml.gz
+curl -fL --retry 2 'https://kaikki.org/ruwiktionary/%D0%AF%D0%BF%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D0%B9/kaikki.org-dictionary-%D0%AF%D0%BF%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D0%B9.jsonl' -o sources/russian-ja.jsonl
+python3 tools/import_dictionaries.py --jmdict sources/JMdict_e.gz \
+  --kanjidic sources/kanjidic2.xml.gz --russian-wiki sources/russian-ja.jsonl
 ```
 
 Reload the extension after importing. Exact English and Russian headwords or glosses are searchable in reverse. Japanese in-page lookup matches a dictionary word starting at the clicked character. Full Japanese morphological analysis is not included. A Russian result is preferred for the same match when Russian is selected; any English-only fallback is labelled. The colloquial examples are original. The [Japan Foundation’s Japanese in Anime & Manga](https://anime-manga.jp/en/about_anime-manga/) is a useful reading reference, not bundled content. Keep one word or expression per lookup. The machine translator may lose slang, dialect and tone; use the context notes as a second check.

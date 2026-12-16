@@ -48,3 +48,10 @@ test('finds a one-kanji word before a particle',()=>{
 test('does not treat an unrelated suffix as a grammar match',()=>{
  assert.deepEqual(lookup(colloq,'お茶った','ja',12,'ru'),[]);
 });
+
+test('shows everyday pronoun meanings before imported out-of-context senses',()=>{
+ for(const [word,gloss] of [['私','я'],['僕','я'],['俺','я'],['君','ты']]){
+  const foreign={forms:[word],readings:[],ru:['другое значение']};
+  assert.equal(lookup(entries.concat(foreign),word,'ja',12,'ru')[0].ru[0],gloss);
+ }
+});

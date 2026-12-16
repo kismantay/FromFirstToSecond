@@ -22,3 +22,29 @@ test('rejects empty queries and non-Japanese phrase pairs',()=>{
  assert.equal(validPair('ja','ru'),true);assert.equal(validPair('en','ru'),false);
  assert.deepEqual(orderLanguages('ru','en'),['ru','ja']);
 });
+
+const colloq=data('colloquial.json');
+test('finds modern speech, Kansai variants and manga sound effects',()=>{
+ for (const [q, id, gloss] of [
+  ['マジで行くの？','マジで','реально'],['なんでやねん！','なんでやねん','да с чего вдруг'],
+  ['行かなきゃ。','行かなくちゃ','мне пора'],['ガーン！','ガーン','вот облом'],
+  ['ｳｹる','ウケる','умора'],['やべー','やばい','капец']
+ ]) {
+  const r=lookup(colloq,q,'ja',12,'ru')[0];
+  assert.equal(r.forms[0],id,q);assert.ok(r.ru.includes(gloss),q);
+  assert.ok(r.usageRu&&r.example.ru,q);
+ }
+ assert.deepEqual(lookup(colloq,'ガン','ja',12,'ru'),[]);
+ assert.equal(lookup(colloq,'жёстко','ru')[0].forms[0],'えぐい');
+});
+test('ranks Russian gloss over same English-only match',()=>{
+ const options=[{forms:['同じ'],readings:[],en:['same'],ru:[]},{forms:['同じ'],readings:[],en:[],ru:['такой же']}];
+ assert.equal(lookup(options,'同じ','ja',12,'ru')[0].ru[0],'такой же');
+ assert.equal(lookup(options,'同じ','ja',12,'en')[0].en[0],'same');
+});
+test('finds a one-kanji word before a particle',()=>{
+ assert.equal(lookup(entries,'猫が好き','ja',12,'ru')[0].forms[0],'猫');
+});
+test('does not treat an unrelated suffix as a grammar match',()=>{
+ assert.deepEqual(lookup(colloq,'お茶った','ja',12,'ru'),[]);
+});
